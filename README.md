@@ -13,7 +13,7 @@ I build innovative solutions and break things apart to understand how they work 
 ### 🚀 What I'm Working On
 
 - **[WaveShield](https://waveshield.xyz)** - A FiveM Anti-Cheat protecting over 25,000 servers from cheaters and exploits  
-- **[Diggit](https://diggit.gg)** - AI agent team that dig into any token (tech or meme) before you buy it.
+- **[Diggit](https://diggit.gg)** - AI agent team that dig into any crypto token (tech or meme) before you buy it.
 - **[Centurion](https://usecenturion.app)** - Spare change from every crypto transaction, rounded up into Robinhood Stock Tokens
 - **[Elite Tokens](https://elitetokens.gg)** - A Fortnite matchmaking platform for competitive matches and tournaments
 - Polymarket bots 🖨️💰
