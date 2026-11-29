@@ -2,6 +2,7 @@
 
 ![GitHub Profile Views](https://komarev.com/ghpvc/?username=AYZNN&style=plastic)
 [![Website](https://img.shields.io/website?label=waveshield.xyz&style=plastic&url=http%3A%2F%2Fwaveshield.xyz)](https://waveshield.xyz)
+[![Website](https://img.shields.io/website?label=diggit.gg&style=plastic&url=http%3A%2F%2Fdiggit.gg)](https://diggit.gg)
 [![Website](https://img.shields.io/website?label=usecenturion.app&style=plastic&url=http%3A%2F%2Fusecenturion.app)](https://usecenturion.app)
 [![Website](https://img.shields.io/website?label=elitetokens.gg&style=plastic&url=http%3A%2F%2Felitetokens.gg)](https://elitetokens.gg)
 
@@ -12,6 +13,7 @@ I build innovative solutions and break things apart to understand how they work 
 ### 🚀 What I'm Working On
 
 - **[WaveShield](https://waveshield.xyz)** - A FiveM Anti-Cheat protecting over 25,000 servers from cheaters and exploits  
+- **[Diggit](https://diggit.gg)** - AI agent team that dig into any token (tech or meme) before you buy it.
 - **[Centurion](https://usecenturion.app)** - Spare change from every crypto transaction, rounded up into Robinhood Stock Tokens
 - **[Elite Tokens](https://elitetokens.gg)** - A Fortnite matchmaking platform for competitive matches and tournaments
 - Polymarket bots 🖨️💰
